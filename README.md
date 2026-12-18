@@ -13,7 +13,7 @@ and making them work better
 
 
 <pre align= 'center'>
-    <i>There is not path to <strong>Happiness</Strong>
+    <i>There is no path to <strong>Happiness</Strong>
       <Strong>Happiness</Strong> is the Path
                         - Thich Nhat Hanh </i>
 </pre>
